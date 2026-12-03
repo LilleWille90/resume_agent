@@ -39,7 +39,7 @@ function addMessage(role, text, meta = null) {
   chatEl.scrollTop = chatEl.scrollHeight;
 }
 
-const PROJECT_NAMES = /bikerbrain|bikemaster|songatlas|song atlas|wavemap|hip.?hop atlas|storytailor|wasteland/i;
+const PROJECT_NAMES = /bikerbrain|bikemaster|songatlas|song atlas|wavemap|hip.?hop atlas|wasteland/i;
 let dockProject = null; // the project the visitor is looking at while the dock is open
 
 async function send(text) {
@@ -157,7 +157,6 @@ const QUESTIONS = {
   bikerbrain: ["How is BikerBrain’s power estimated?", "Which sensors does BikerBrain work with?", "How is BikerBrain tested?"],
   songatlas: ["Where does SongAtlas get its chart data?", "How does the SongAtlas Apple Music export work?", "Why did Mattias build SongAtlas?"],
   wavemap: ["How is Wavemap’s 3D map built?", "How does Wavemap handle sources?", "How were Wavemap’s 3D models and sounds made?"],
-  storytailor: ["How does Storytailor turn a recording into a book?", "Which AI models does Storytailor use?", "How does the Storytailor demo work?"],
   wasteland: ["How was Wasteland Racer built with AI?", "How do the rockets in Wasteland Racer work?", "What did Mattias learn making a game?"],
 };
 const fab = document.querySelector(".agent-fab");

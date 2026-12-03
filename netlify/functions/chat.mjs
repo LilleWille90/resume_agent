@@ -34,7 +34,7 @@ function isNamedProjectQuery(query, doc) {
     .replaceAll("hiphopatlas", "wavemap")
     .replaceAll("wastelandracer", "wasteland");
   const docKey = normalise(doc);
-  const projects = ["storytailor", "bikemaster", "songatlas", "wavemap", "wasteland", "resumeagent"];
+  const projects = ["bikemaster", "songatlas", "wavemap", "wasteland", "resumeagent"];
   return projects.some(project => queryKey.includes(project) && docKey.includes(project));
 }
 

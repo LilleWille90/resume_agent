@@ -39,7 +39,6 @@ Led internal digitalisation through tooling, automation and workflow improvement
 
 **BikeMaster** - Founder and product builder for a native iOS/watchOS connected cycling product. Uses GPS, IMU, sensors, weather and route intelligence; AI-assisted development accelerates delivery while core ride logic remains deterministic.
 
-**StoryTailor** - Built an end-to-end service turning a spoken story into a printed children's book: transcription, story and character analysis, page structure, prompts, image generation, PDF/layout, payment and Lulu print fulfilment.
 
 **Resume Agent** - Want to know more? Reach out directly to me, or ask Mattias' Resume Agent - always available to answer questions about my experience, projects and working style.
 
